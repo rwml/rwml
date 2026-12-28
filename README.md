@@ -1,94 +1,47 @@
-<div align="center">
-  <!-- <img src="URL_DE_TON_IMAGE" alt="Header" width="100%" /> -->
-</div>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-narrow.webp">
+    <img src="assets/banner.webp" width="100%" alt="rwml. Web apps, data and bots.">
+  </picture>
+</p>
 
-<div align="center">
+<h3 align="center"><picture><img src="assets/title-skills.webp" height="72" alt="Skills"></picture></h3>
 
-### 🛠 Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL/SQL-F80000?style=for-the-badge)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/skills-narrow.webp">
+    <img src="assets/skills.webp" width="100%" alt="Languages: Python, JavaScript, PHP, SQL. Databases: PostgreSQL, Oracle, MySQL, SQLite, DBeaver, DataGrip. Data and BI: Power BI, Superset, PowerAMC. Web: HTML5, CSS3, React, Symfony, Flask. DevOps: Git, Docker, Linux, Nginx, Proxmox, Cloudflare. AI: Gemini, Claude, ChatGPT. Editors: VS Code, Cursor, PyCharm, PhpStorm, WebStorm, Antigravity.">
+  </picture>
+</p>
 
-### 🗄️ Databases, BI & Data Analytics
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DataGrip](https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Apache Superset](https://img.shields.io/badge/Apache%20Superset-24292E?style=for-the-badge&logo=apache&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-372923?style=for-the-badge&logo=dbeaver&logoColor=white)
-![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
+<h3 align="center"><picture><img src="assets/title-projects.webp" height="72" alt="Projects"></picture></h3>
 
-### 🧠 Artificial Intelligence & LLM
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/moonwalker-narrow.webp">
+    <img src="assets/moonwalker.webp" width="100%" alt="Moonwalker: tracks my Michael Jackson listening on Spotify and turns it into dashboards. Python, Flask, PostgreSQL, Chart.js.">
+  </picture>
+</p>
 
-### 💻 IDE & Environments
-![WebStorm](https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white)
-![PhpStorm](https://img.shields.io/badge/PhpStorm-000000?style=for-the-badge&logo=phpstorm&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![VSCodium](https://img.shields.io/badge/VSCodium-2F80ED?style=for-the-badge&logo=vscodium&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+<p align="center">
+  <a href="https://github.com/rwml/RestoN"><img src="assets/reston.webp" width="410" alt="Resto'N: bookings, menus and orders for restaurants, a university team project. PHP, Symfony, Doctrine, MySQL."></a>
+  <a href="https://apero-wwat.vercel.app"><img src="assets/apero.webp" width="410" alt="Apéro Clock: where in the world it is time for a drink, plus a blood alcohol estimate. JavaScript, Leaflet, Chart.js."></a>
+  <picture><img src="assets/marvel.webp" width="410" alt="Marvel Tracker: watch the MCU in chronological order with others. Python, Flask, PostgreSQL, PWA."></picture>
+  <picture><img src="assets/casabot.webp" width="410" alt="CasaBot: Discord bot that follows Spanish Royal House news. Python, discord.py, BeautifulSoup."></picture>
+  <picture><img src="assets/authgate.webp" width="410" alt="AuthGate: single sign-on portal for self-hosted services, with TOTP and per-site access rules. Node.js, SQLite, Docker, Nginx."></picture>
+  <picture><img src="assets/planning.webp" width="410" alt="Shared planning: installable app to plan outings with friends. React, TypeScript, PostgreSQL."></picture>
+</p>
 
-### ⚙️ Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+<p align="center">
+  <a href="https://github.com/rwml/RestoN"><b>Resto'N source code</b></a> · <a href="https://apero-wwat.vercel.app"><b>Try Apéro Clock</b></a>
+</p>
 
-</div>
+<h3 align="center"><picture><img src="assets/title-stats.webp" height="72" alt="Stats"></picture></h3>
 
----
+<p align="center">
+  <picture><img src="https://streak-stats.demolab.com/?user=rwml&background=182329&border=3d4f57&ring=0ea5e9&fire=0ea5e9&stroke=3d4f57&currStreakNum=f0f3f5&sideNums=f0f3f5&currStreakLabel=33b5f5&sideLabels=33b5f5&dates=bdc8ce&border_radius=10&disable_animations=true" alt="Contribution streak of rwml"></picture>
+</p>
 
-## 🚀 Featured Projects
-
-### 🌐 Web & Applications
-
-- **[Resto'N](https://github.com/rwml/RestoN)** • *Restaurant Management Platform (SAÉ)*  
-  Full-featured restaurant management and ordering web application. Real-time table reservations, menu catalog, customer ordering interface, and administration dashboard.  
-  🛠 Stack: **Symfony**, **PHP**, **Twig**, **Doctrine**, **MySQL**
-
-- **Apéro Clock** • *World Clock & Blood Alcohol Simulator*  
-  Interactive web application featuring a real-time world map of cocktail hours across time zones and a graphical blood alcohol concentration simulator (Widmark formula with dichotomy elimination).  
-  🛠 Stack: **JavaScript (Vanilla)**, **HTML5**, **CSS3**, **OpenStreetMap** • 🔗 Live: [apero-wwat.vercel.app](https://apero-wwat.vercel.app)
-
-- **Marvel Tracker** • *MCU Chronological Marathon Tracker (PWA)*  
-  Collaborative Progressive Web App allowing multiple users to synchronize and track their real-time progression through the Marvel Cinematic Universe in chronological order.  
-  🛠 Stack: **Python**, **Flask**, **PostgreSQL**, **PWA**
-
----
-
-### 🤖 Automation & Bots
-
-- **CasaBot** • *Autonomous Discord Intelligence Bot*  
-  Autonomous Discord bot managing real-time news monitoring for the Spanish Royal House: weekly agenda scraping, official high-res photo downloads, YouTube live broadcast alerts, and thematic channel archiving.  
-  🛠 Stack: **Python**, **Discord.py**, **Web Scraping**, **YouTube API**, **SQLite**
-
----
-
-### 📊 Data Analytics
-
-- **Moonwalker** • *Spotify Data Analytics (Michael Jackson)*  
-  Music data analytics application tracking real-time Spotify listening history into PostgreSQL, generating interactive dashboard analytics, daily/monthly stats, and top track charts.  
-  🛠 Stack: **Python**, **Flask**, **Spotify API**, **PostgreSQL**, **Chart.js**
-
----
-
-<div align="center">
-
-### 📊 Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=rwml&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rwml&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-
-</div>
+<p align="center">
+  <picture><img src="https://github-readme-activity-graph.vercel.app/graph?username=rwml&bg_color=182329&color=f0f3f5&line=0ea5e9&point=f0f3f5&title_color=33b5f5&area=true&area_color=0ea5e9&hide_border=true&radius=10" width="100%" alt="Contribution graph of rwml"></picture>
+</p>
